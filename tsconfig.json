@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "noImplicitAny": false,
+    "allowImportingTsExtensions": true,
+    "esModuleInterop": true,
+    "module": "nodenext",
+    "types": [
+      "node"
+    ]
+  }
+}

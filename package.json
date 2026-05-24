@@ -1,0 +1,15 @@
+{
+  "name": "nyades-group-bot-invite-system",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-strip-types --experimental-sqlite  vrc_group_finder.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1"
+  }
+}
