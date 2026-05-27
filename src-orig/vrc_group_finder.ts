@@ -1,19 +1,9 @@
-/**
- * VRChat Group Finder v2 (Node.js Нативный)
- * ========================================
- * - Автоматически читает authcookie из VRCX.sqlite3 через node:sqlite
- * - Запоминает выбранную группу между запусками
- * - Живой мониторинг: обновляется при нажатии R
- * - Показывает кто из инстанса состоит в твоей группе
- * * Требования: Node.js 22.5.0+ (для node:sqlite) и 22.6.0+ (для strip-types)
- * Запуск: node --experimental-strip-types --experimental-sqlite vrc_group_finder.ts
- */
 
 import fs from 'node:fs';
 import path from 'node:path';
 import readline from 'node:readline';
-import { getCurrentInstancePlayers } from './src/logs-parser.ts';
-import { loadCookies } from './src/vrcx.ts';
+import { getCurrentInstancePlayers } from './logs-parser.ts';
+import { loadCookies } from './vrcx.ts';
 
 
 const SAVE_FILE = path.join(typeof import.meta.dirname !== 'undefined' ? import.meta.dirname : process.cwd(), 'vrc_gf_save.json');

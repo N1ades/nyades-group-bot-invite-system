@@ -4,12 +4,35 @@
   "description": "",
   "license": "ISC",
   "author": "",
-  "main": "index.js",
+  "main": "vrc_group_finder_electron.ts",
   "type": "module",
   "scripts": {
-    "start": "node --experimental-strip-types --experimental-sqlite  vrc_group_finder.ts"
+    "start": "node --experimental-strip-types --experimental-sqlite vrc_group_finder.ts",
+    "gui": "node --experimental-strip-types --experimental-sqlite vrc_group_finder_gui.ts",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "tauri": "tauri"
+  },
+  "dependencies": {
+    "@nodegui/nodegui": "^0.74.2",
+    "@tanstack/react-query": "^5.100.14",
+    "@tauri-apps/api": "^2.11.0",
+    "@tauri-apps/plugin-fs": "^2.5.1",
+    "@tauri-apps/plugin-http": "^2.5.9",
+    "@tauri-apps/plugin-opener": "^2",
+    "@tauri-apps/plugin-sql": "^2.4.0",
+    "@tauri-apps/plugin-store": "^2.4.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
   },
   "devDependencies": {
-    "@types/node": "^25.9.1"
+    "@tauri-apps/cli": "^2",
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "@vitejs/plugin-react": "^4.6.0",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.4"
   }
 }
