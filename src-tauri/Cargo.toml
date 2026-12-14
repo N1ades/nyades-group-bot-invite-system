@@ -30,3 +30,10 @@ rusqlite = { version = "0.31", features = ["bundled"] }
 base64 = "0.22"
 tauri-plugin-store = "2"
 tauri-plugin-sql = { version = "2", features = ["sqlite"] }
+
+# Opt-in local build: cargo build --profile dev-lean
+[profile.dev-lean]
+inherits = "dev"
+debug = 0
+opt-level = 2
+strip = "symbols"
